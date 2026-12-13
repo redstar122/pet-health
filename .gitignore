@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+/users.txt
+/pets.csv
+/pet_accounts.csv
+/vaccinations.csv
+/appointments.csv
+/pawhealth/users.txt
+/pawhealth/pets.csv
+
+/.github/modernize/.runtime/
